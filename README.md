@@ -52,16 +52,16 @@ npm run dev
 ## Tính năng
 
 ### Admin
-- 📤 Upload tài liệu (PDF, Word, TXT)
-- 📊 Thống kê tài liệu
-- 🗑️ Xóa tài liệu
-- 📋 Quản lý danh mục
+- Upload tài liệu (PDF, Word, TXT)
+- Thống kê tài liệu
+- Xóa tài liệu
+- Quản lý danh mục
 
 ### User
-- 💬 Chat với AI
-- 🔍 Tìm kiếm thông tin trong tài liệu
-- 📚 Hiển thị nguồn tham khảo
-- 💡 Câu hỏi gợi ý
+- Chat với AI
+- Tìm kiếm thông tin trong tài liệu
+- Hiển thị nguồn tham khảo
+- Câu hỏi gợi ý
 
 ## Yêu cầu hệ thống
 - Node.js 18+
